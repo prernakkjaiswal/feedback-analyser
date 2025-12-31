@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Feedback Sentiment Analyzer",
+  "description": "Instantly analyze customer feedback to identify overall sentiment, key pain points, and positive highlights using Gemini.",
+  "requestFramePermissions": []
+}
